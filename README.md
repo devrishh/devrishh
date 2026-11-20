@@ -11,7 +11,7 @@ I'd rather ship than just study. Most of what I build starts with a real problem
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[nod](https://nod-s.com)** | QR review flow for local businesses. Customers scan, rate on a slider or just *smile at the camera*, pick what stood out, and AI writes a short, human-sounding Google review. Includes an admin studio for managing businesses. | Vanilla JS · Vercel Functions · NVIDIA NIM (Gemma) · webcam smile detection |
+| **[nod](https://nodreviews.vercel.app/demo)** | QR review flow for local businesses. Customers scan, rate on a slider or just *smile at the camera*, pick what stood out, and AI writes a short, human-sounding Google review. Includes an admin studio for managing businesses. | Vanilla JS · Vercel Functions · NVIDIA NIM (Gemma) · webcam smile detection |
 | **SAYA** | Ad-free music player PWA. Searches YouTube, streams audio through a server proxy, works offline after downloading, and suggests what to play next based on your listening history. Gives each user their own library and playlists. | Node.js · Express · PostgreSQL · yt-dlp · Service Workers · Docker on Railway |
 | **[Sneaker Spa](https://sneaker-spa.vercel.app)** | Live e-commerce site for a sneaker-care startup. Has a scroll-driven 3D product animation, a UPI checkout and orders sent over WhatsApp. | JavaScript · frame-sequence scroll animation · Vercel |
 | **Daily Quest** | Gamified productivity app. Your daily routine becomes quests, XP and achievements, with Gemini built in. Installable as a PWA. | React · Vite · Tailwind · Express · Google Gemini |
