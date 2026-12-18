@@ -1,71 +1,46 @@
-<h1 align="left">Hey, I'm Rishi 👋</h1>
+# Hi, I'm Rishi 👋
 
-**B.Tech CSE (AI & ML) student at GLA University** · I build AI-powered web tools and ship them to real users.
-📍 Delhi, India · 💼 Open to **remote internships** and freelance projects
+**Software developer building data-driven and AI products. Winner, Transport Stack Hackathon 2026 (Delhi).**
+B.Tech CSE (AI & ML), GLA University · 📍 New Delhi, India · 💼 Open to internships and freelance work · ✉️ rishicares157@gmail.com
 
-I'd rather ship than just study. Most of what I build starts with a real problem for a real business, then goes from a prototype to a live deployment.
+I like projects that start with a real problem and end in something people can use, and I like measuring whether they work.
 
 ---
 
-### 🛠️ What I've built
+### Featured
 
-| Project | What it does | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| **[nod](https://nodreviews.vercel.app/demo)** | QR review flow for local businesses. Customers scan, rate on a slider or just *smile at the camera*, pick what stood out, and AI writes a short, human-sounding Google review. Includes an admin studio for managing businesses. | Vanilla JS · Vercel Functions · NVIDIA NIM (Gemma) · webcam smile detection |
-| **SAYA** | Ad-free music player PWA. Searches YouTube, streams audio through a server proxy, works offline after downloading, and suggests what to play next based on your listening history. Gives each user their own library and playlists. | Node.js · Express · PostgreSQL · yt-dlp · Service Workers · Docker on Railway |
-| **[Sneaker Spa](https://sneaker-spa.vercel.app)** | Live e-commerce site for a sneaker-care startup. Has a scroll-driven 3D product animation, a UPI checkout and orders sent over WhatsApp. | JavaScript · frame-sequence scroll animation · Vercel |
-| **Daily Quest** | Gamified productivity app. Your daily routine becomes quests, XP and achievements, with Gemini built in. Installable as a PWA. | React · Vite · Tailwind · Express · Google Gemini |
-| **Cognitive Wellness Monitor** | Privacy-first IoT system that estimates stress and focus from keystroke dynamics, posture and room conditions. | ESP32 · MQTT (Mosquitto) · Python ML · Web dashboard |
-| **LipVision AI** | Lip-reading engine that works on live video and on uploads. An LLM then corrects the decoded text. *(college project)* | Python · Computer Vision · Llama 3 via Ollama |
+| **[Seat Signal](https://github.com/devrishh/Seat-Signal)** · [live](https://dtc-seat-signal.vercel.app/) | Delhi bus and metro planner that shows how crowded each ride will be and your chance of a seat. Built from 2.5M ONDC e-tickets, bus GPS and GTFS. Ride time typically 2.4 min off vs 4.3 for the official ETA calculator on 77 real rides. **Hackathon winner.** | Python · FastAPI · NumPy · JavaScript |
+| **[tinyredis](https://github.com/devrishh/tinyredis)** | Redis-compatible server in Go with zero dependencies: RESP, TTL expiry, AOF persistence with group commit, crash recovery. 0.88× Redis 7 on GET. | Go |
+| **[durable-agent](https://github.com/devrishh/durable-agent)** | LLM agent that survives `kill -9`: event-sourced log, crash-safe resume, idempotent side effects. | Python · SQLite |
+| **[hybrid-rag](https://github.com/devrishh/hybrid-rag)** | BM25 from scratch + dense retrieval + learned reranker, evaluated with bootstrap confidence intervals. | Python |
+| **[agent-eval](https://github.com/devrishh/agent-eval)** | Benchmark for tool-using agents: state-graded tasks, pass^k reliability, fault injection, prompt-injection safety. | Python |
+| **[codebase-mcp](https://github.com/devrishh/codebase-mcp)** | MCP server written from scratch (JSON-RPC over stdio) for sandboxed, symbol-aware code search. | Python |
+| **[PairBoard](https://github.com/devrishh/PairBoard)** | Use a Windows laptop's keyboard and mouse on an Android phone over Wi-Fi. | Python · Java |
 
-<sub>🔒 Some repos are private because they're client or in-progress work. Happy to walk through the code on a call.</sub>
+### Client work (live)
+
+- **[Ganga Mineral](https://gangamineral.vercel.app)**: brand site for a packaged-water startup, with a 3D bottle viewer, label preview and WhatsApp quote requests.
+- **[Sneaker Spa](https://sneaker-spa.vercel.app)**: e-commerce store with a scroll-driven product animation, UPI checkout and WhatsApp orders.
+
+### Earlier builds
+
+[nod](https://nodreviews.vercel.app/demo) (QR-to-review flow with smile detection) · SAYA (music streaming PWA) · Daily Quest (gamified productivity app) · LipVision AI (lip reading with LLM correction) · Cognitive Wellness Monitor (ESP32 stress and focus tracking)
+
+<sub>Some repos are private because they are client or in-progress work. Happy to walk through the code on a call.</sub>
 
 ---
 
-### 🧰 Tech I work with
+### Tools
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frontend & Backend**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-
-**AI & Automation**
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Deploy & Hardware**
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-
----
-
-### 🌱 Right now
-
-- Taking **nod** from a working build to its first paying businesses
-- Going deeper into **end-to-end ML**: training, tuning and evaluation, beyond just calling APIs
-- Sharpening **DSA** through the BridgeLabz training program
-
----
-
-### 📫 Reach me
-
-[![Email](https://img.shields.io/badge/rishicares157@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rishicares157@gmail.com)
